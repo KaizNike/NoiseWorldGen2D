@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://cf7sbk0mr62jl"]
+
+[ext_resource type="PackedScene" uid="uid://cel36etvfoq45" path="res://addons/NoiseWorldGen2D/src/NoiseWorldGen3D/world_3d_4.tscn" id="1_0jfvl"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1eoqg"]
+frequency = 0.3625
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8msac"]
+noise = SubResource("FastNoiseLite_1eoqg")
+seamless = true
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_b8ofr"]
+panorama = SubResource("NoiseTexture2D_8msac")
+
+[sub_resource type="Sky" id="Sky_vqbih"]
+sky_material = SubResource("PanoramaSkyMaterial_b8ofr")
+
+[sub_resource type="Environment" id="Environment_1i5r0"]
+background_mode = 2
+sky = SubResource("Sky_vqbih")
+ambient_light_source = 1
+reflected_light_source = 1
+glow_enabled = true
+fog_enabled = true
+fog_mode = 1
+fog_light_energy = 0.0
+fog_density = 0.5478
+fog_sky_affect = 0.825
+fog_depth_curve = 0.21763763
+
+[node name="Solar2" type="Node3D" unique_id=790788917]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1676506289]
+
+[node name="World3D-3" parent="CSGBox3D" unique_id=971589206 instance=ExtResource("1_0jfvl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -419.14462, 0, 0)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=309360403]
+environment = SubResource("Environment_1i5r0")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2079279801]
+transform = Transform3D(0.86602545, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660253, -449, 0, 197)
+current = true

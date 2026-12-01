@@ -16,8 +16,8 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="NoiseWorldGen2D"
 config/description="Tilemap tool script built to make simple noise-based worlds."
-run/main_scene="res://addons/NoiseWorldGen2D/src/NoiseWorldGen2D.tscn"
-config/features=PackedStringArray("4.6")
+run/main_scene="uid://dlg43ri4gqojn"
+config/features=PackedStringArray("4.7")
 config/icon="res://Icon256.png"
 
 [debug]

@@ -17,5 +17,5 @@ seamless = true
 render_priority = 1
 shader = ExtResource("1_40f4t")
 shader_parameter/noise_tex = SubResource("NoiseTexture2D_70f0g")
-shader_parameter/speed = 0.02
+shader_parameter/speed = 0.015
 shader_parameter/cloud_color = Color(0.20859098, 0.9947316, 1, 1)

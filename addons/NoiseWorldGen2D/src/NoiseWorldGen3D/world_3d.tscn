@@ -11,12 +11,12 @@
 [ext_resource type="Script" uid="uid://o8fqfih6y2xt" path="res://addons/NoiseWorldGen2D/src/actor_equipment.gd" id="9_i71fx"]
 [ext_resource type="Script" uid="uid://c7n2sxui30orv" path="res://addons/NoiseWorldGen2D/src/canvas_layer.gd" id="10_wg6xa"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_k2oj3"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_qiflk"]
 viewport_path = NodePath("SubViewport")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_brxsq"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_k2oj3")
+albedo_texture = SubResource("ViewportTexture_qiflk")
 
 [sub_resource type="SphereMesh" id="SphereMesh_y7mum"]
 resource_local_to_scene = true
@@ -225,6 +225,10 @@ text = "Check Out 3D"
 
 [node name="Camera2D" type="Camera2D" parent="SubViewport/NoiseWorldGen2D" unique_id=227218033]
 enabled = false
+limit_left = 0
+limit_top = 0
+limit_right = 600
+limit_bottom = 648
 
 [node name="CreateTime" type="Timer" parent="SubViewport/NoiseWorldGen2D" unique_id=1547185756]
 wait_time = 4.800000000000001

@@ -1,4 +1,4 @@
-@tool
+@tool ## MADE BY GEMINI : A GOoGLE AI
 extends RigidBody3D
 
 @onready var clouds = $World/Clouds
@@ -41,12 +41,13 @@ func _ready():
 
 func _generate_planet():
 	# Remove old mesh if it exists
-	if World.mesh:
-		World.mesh = null
-		#remove_child(planet_mesh_instance)
-		#planet_mesh_instance.queue_free()
-		#remove_child(clouds)
-		#clouds.queue_free()
+	if World:
+		if World.mesh:
+			World.mesh = null
+			#remove_child(planet_mesh_instance)
+			#planet_mesh_instance.queue_free()
+			#remove_child(clouds)
+			#clouds.queue_free()
 
 	# Configure noise
 	noise_3d.noise_type = FastNoiseLite.TYPE_SIMPLEX
